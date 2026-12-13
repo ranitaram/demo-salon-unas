@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Nail art placeholder">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4A8C7" />
+      <stop offset="1" stop-color="#2E1F5E" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#g3)" />
+  <circle cx="310" cy="300" r="90" fill="#FFFFFF" opacity="0.5" />
+  <circle cx="500" cy="360" r="120" fill="#36C6C5" opacity="0.55" />
+  <text x="400" y="620" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#FFFFFF">Nail art</text>
+  <text x="400" y="670" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#F6F2FC">placeholder · reemplazar</text>
+</svg>

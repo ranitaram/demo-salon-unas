@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Pedicure spa placeholder">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F2FC" />
+      <stop offset="1" stop-color="#B9A6E0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#g4)" />
+  <ellipse cx="400" cy="340" rx="200" ry="120" fill="#FFFFFF" opacity="0.6" />
+  <circle cx="360" cy="330" r="40" fill="#E85D9A" opacity="0.8" />
+  <circle cx="440" cy="330" r="40" fill="#36C6C5" opacity="0.8" />
+  <text x="400" y="620" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#2E1F5E">Pedicure spa</text>
+  <text x="400" y="670" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#6B5B7E">placeholder · reemplazar</text>
+</svg>

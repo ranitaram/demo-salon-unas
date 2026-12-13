@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Logo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E1F5E" />
+      <stop offset="1" stop-color="#4A2F7A" />
+    </linearGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4A8C7" />
+      <stop offset="1" stop-color="#36C6C5" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="48" fill="url(#bg)" />
+  <path d="M100 44c18 21 30 35 30 51a30 30 0 1 1-60 0c0-16 12-30 30-51Z" fill="url(#drop)" />
+  <circle cx="100" cy="97" r="10" fill="#F6F2FC" />
+  <text x="100" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#F6F2FC">logo</text>
+</svg>
