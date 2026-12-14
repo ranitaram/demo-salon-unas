@@ -69,7 +69,7 @@ export const site: Site = {
   features: unas.features,
   services: unas.services,
   gallery: unas.galleryAlts.map((alt, index) => ({
-    src: `/image/${slug}/gallery-0${index + 1}.svg`,
+    src: `/image/${slug}/gallery-0${index + 1}.png`,
     alt: `${alt} en ${name}`,
   })),
   reviews: unas.reviews,

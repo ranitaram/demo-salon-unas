@@ -80,7 +80,7 @@ export default function Hero() {
           <div className="relative rounded-3xl border border-line bg-surface p-3 shadow-[0_30px_70px_-40px_var(--glow-rosa)]">
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-accent-soft">
               <Image
-                src={`/image/${site.slug}/hero.svg`}
+                src={`/image/${site.slug}/hero.png`}
                 alt={`Trabajo destacado de ${site.name}`}
                 fill
                 priority
